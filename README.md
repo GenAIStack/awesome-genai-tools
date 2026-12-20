@@ -50,6 +50,7 @@ Image V2 is a practical web platform for AI image generation and editing, design
 ## 🎨 Image Generation
 
 ### Proprietary / Web-Based
+* **[Ace Data Cloud Studio](https://studio.acedata.cloud/)** - Browser-based image generation and editing that supports reference photos and branded workspaces for customer trials.
 * **[Midjourney](https://www.midjourney.com/)** - The industry standard for artistic style and texture. Runs on Discord.
 * **[DALL·E 3](https://openai.com/dall-e-3)** - OpenAI's model, excellent at following complex prompt instructions.
 * **[Image V2](https://imagev2.org/)** - Browser-based AI image generation and editing platform with multiple model workflows.
