@@ -78,6 +78,7 @@ Image V2 is a practical web platform for AI image generation and editing, design
 * **[Adobe Firefly Video](https://firefly.adobe.com/)** - Adobe's generative video and creative editing surface inside Firefly.
 * **[Higgsfield](https://higgsfield.ai/)** - AI video and image platform focused on cinematic camera moves, presets, and social video workflows.
 * **[Luma Dream Machine](https://lumalabs.ai/)** - High-quality, fast video generation.
+* **[LobbyClip](https://www.lobbyclip.com/)** - Two-photo Hotel Lobby-style duo clips for friends, couples or pets, with paid 480p/720p MP4 exports.
 * **[Kling AI](https://kling.kuaishou.com/)** - Capable of generating longer video sequences (up to 2 mins).
 * **[Hailuo AI](https://hailuoai.video/)** - MiniMax-backed AI video generator for text-to-video and image-to-video clips.
 * **[Sceneflare](https://sceneflare.com/)** - AI creative workspace for image generation, video generation, effects, and editing tools.
